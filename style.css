@@ -1485,7 +1485,7 @@ hr.invis1 {
 .post-box .date{
 	display: inline-block;
 	position: absolute;
-	top: 15px;
+	bottom: 15px;
 	right: 15px;
 	background: #333333;
 	color: #fff;
